@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="4dp"
+    android:layout_margin="10dp"
+    app:cardBackgroundColor="@color/secondary_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <!--icon and date ordered-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_vertical"
+            android:padding="2dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="29dp"
+                android:layout_weight="1"
+                android:src="@drawable/ic_agrospot_main_appicon"
+                android:contentDescription="@string/orders_invoice_image_txt"
+                android:layout_gravity="center_vertical"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="7"/>
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/orders_ordered_date_label_txt"
+                android:layout_marginEnd="4dp"
+                android:textSize="8sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:letterSpacing="0.06"/>
+
+            <TextView
+                android:id="@+id/orders_ordered_date_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/orders_order_date_txt"
+                android:layout_marginEnd="2dp"
+                android:textSize="8sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:letterSpacing="0.06"/>
+
+        </LinearLayout>
+
+        <!--icon and date ordered-->
+
+        <!--warning-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/orders_warning_1_txt"
+            android:textSize="10sp"
+            android:fontFamily="@font/poppins"
+            android:textStyle="bold"
+            android:textColor="@color/primary_red"
+            android:layout_marginBottom="8dp"
+            android:letterSpacing="0.07"/>
+
+        <!--warning-->
+
+        <!--invoice id-->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_vertical"
+            android:layout_marginBottom="17dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/orders_invoice_id_label_txt"
+                android:fontFamily="@font/poppins"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="7dp"
+                android:letterSpacing="0.07"/>
+
+            <TextView
+                android:id="@+id/order_invoiceId_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/orders_invoiceId_txt"
+                android:fontFamily="@font/poppins"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:layout_gravity="center_vertical"
+                android:letterSpacing="0.07"/>
+
+        </LinearLayout>
+
+        <!--invoice id-->
+
+        <!--Details Section-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp"
+            android:layout_gravity="center_vertical">
+
+            <!--product image-->
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/img_carrot_image"
+                android:contentDescription="@string/string_product_image_desc_txt"/>
+
+            <!--product image-->
+
+            <!--invoice details-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical">
+
+                <!--order id-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_order_id_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_orderId_Id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_order_id_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--order id-->
+
+                <!--product name-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_item_name_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_product_name_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_product_name_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--product name-->
+
+                <!--buyer name-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_buyer_name_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_buyer_name_txt_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_buyer_name_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--buyer name-->
+
+                <!--seller name-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_seller_name_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_seller_name_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_seller_name_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--seller name-->
+
+                <!--Quantity-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_quantity_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_quantity_txt_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
+                        android:text="@string/orders_quantity_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_quantity_measurment_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--Quantity-->
+
+                <!--Total-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_total_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
+                        android:text="@string/orders_total_currency_type_label_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_total_price_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:text="@string/orders_total_price_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/orders_pricePer_kilo_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/orders_price_per_kilo_txt"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:layout_marginEnd="6dp"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Per kilo"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--Total-->
+
+            </LinearLayout>
+
+            <!--invoice details-->
+
+        </LinearLayout>
+
+        <!--Details Section-->
+
+        <!--warning section-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_vertical"
+            android:layout_marginBottom="13dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_horizontal"
+                android:text="@string/orders_warning_2_txt"
+                android:letterSpacing="0.09"
+                android:lineHeight="20dp"
+                android:fontFamily="@font/poppins"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_red"/>
+
+        </LinearLayout>
+
+        <!--warning section-->
+
+        <!--Button Section-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_gravity="center_horizontal">
+
+            <!--space-->
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+            <!--space-->
+
+            <!--update button-->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:id="@+id/ordersConfirmHandoverBtnId"
+                android:layout_width="135dp"
+                android:layout_height="35dp"
+                app:cardCornerRadius="2dp"
+                android:clickable="true"
+                android:layout_gravity="center"
+                app:strokeWidth="0dp"
+                app:contentPadding="7dp"
+                android:layout_marginEnd="17dp"
+                app:cardBackgroundColor="@color/primary_green">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Confirm handover"
+                    android:textSize="10sp"
+                    android:fontFamily="@font/poppins"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_white_text"
+                    android:letterSpacing="0.07"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!--update button-->
+
+            <!--delete button-->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:id="@+id/ordersDeleteBtnId"
+                android:layout_width="40dp"
+                android:layout_height="35dp"
+                app:cardCornerRadius="2dp"
+                android:clickable="true"
+                app:strokeWidth="0dp"
+                android:layout_gravity="center"
+                app:contentPadding="7dp"
+                app:cardBackgroundColor="@color/primary_red">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/orders_delete_order_button_txt"
+                    android:src="@drawable/ic_delete_icon"
+                    app:tint="@color/primary_black_text"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!--delete button-->
+
+        </LinearLayout>
+
+        <!--Button Section-->
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

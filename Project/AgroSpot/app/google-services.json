@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "459047432533",
+    "project_id": "agrospot-fdfa5",
+    "storage_bucket": "agrospot-fdfa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459047432533:android:38bea4c3e0c14bef503fdc",
+        "android_client_info": {
+          "package_name": "lk.lifesystemsinc.agrospot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXZo41nwDMfQKXEgYZ6cLJoBSKOjlfI2k"
+        },
+        {
+          "current_key": "AIzaSyD6w8E1fojTQ7IBoer00I4Fa9bK7hmSgPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459047432533:android:6f73d04a59ab88aa503fdc",
+        "android_client_info": {
+          "package_name": "lk.lifesystemsinc.agrospotfarmer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXZo41nwDMfQKXEgYZ6cLJoBSKOjlfI2k"
+        },
+        {
+          "current_key": "AIzaSyD6w8E1fojTQ7IBoer00I4Fa9bK7hmSgPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

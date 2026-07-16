@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:strokeWidth="0dp"
+    app:cardCornerRadius="4dp"
+    android:layout_margin="10dp"
+    app:cardBackgroundColor="@color/primary_mint_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <!--icon and date ordered-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_vertical"
+            android:padding="2dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="29dp"
+                android:layout_weight="1"
+                android:src="@drawable/ic_agrospot_payment_transaction"
+                android:contentDescription="withdrawal req image"
+                android:layout_gravity="center_vertical"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="7"/>
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="Withdrawal req Id:-"
+                android:layout_marginEnd="4dp"
+                android:textSize="9sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:letterSpacing="0.06"/>
+
+            <TextView
+                android:id="@+id/withdrawal_req_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="#AGS1254"
+                android:textSize="9sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold"
+                android:textColor="@color/primary_black_text"
+                android:letterSpacing="0.06"/>
+
+        </LinearLayout>
+
+        <!--icon and date withdrawal req id-->
+
+        <!--Details Section-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp"
+            android:layout_gravity="center_vertical">
+
+            <!--invoice details-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical">
+
+                <!--req date-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Requested date :-"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/withdrawal_req_date_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2026 - 02 - 13"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--req date-->
+
+                <!--withdrawal amount-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Withdrawal amount :-"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LKR"
+                        android:layout_marginEnd="4dp"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/withdrawal_amount_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="15000.00"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--withdrawal amount-->
+
+                <!--withdrawal status-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="11dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Withdrawal status :-"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_dark_teal"
+                        android:letterSpacing="0.07"
+                        android:layout_marginEnd="27dp"
+                        android:layout_gravity="center_vertical"/>
+
+                    <TextView
+
+                        android:id="@+id/withdrawal_status_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pending"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_dark_teal"
+                        android:letterSpacing="0.07"
+                        android:layout_gravity="center_vertical"/>
+
+                </LinearLayout>
+
+                <!--withdrawal status-->
+
+            </LinearLayout>
+
+            <!--invoice details-->
+
+        </LinearLayout>
+
+        <!--Details Section-->
+
+        <!--Button Section-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_gravity="center_horizontal">
+
+            <!--space-->
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+            <!--space-->
+
+            <!--delete button-->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:id="@+id/withdrawalDeleteBtnId"
+                android:layout_width="40dp"
+                android:layout_height="35dp"
+                app:cardCornerRadius="2dp"
+                android:clickable="true"
+                app:strokeWidth="0dp"
+                android:layout_gravity="center"
+                app:contentPadding="7dp"
+                app:cardBackgroundColor="@color/primary_red">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/orders_delete_order_button_txt"
+                    android:src="@drawable/ic_delete_icon"
+                    app:tint="@color/primary_black_text"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!--delete button-->
+
+        </LinearLayout>
+
+        <!--Button Section-->
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home_nav_id"
+        android:icon="@drawable/ic_home_icon"
+        android:title="@string/bottom_nav_home_txt"
+        android:iconTint="@color/primary_icon"/>
+
+    <item android:id="@+id/user_manage_nav_id"
+        android:icon="@drawable/ic_user_manage_icon"
+        android:title="@string/bottom_nav_users_txt"
+        android:iconTint="@color/primary_icon"/>
+
+    <item android:id="@+id/farmer_manage_nav_id"
+        android:icon="@drawable/ic_farmer_manage_icon"
+        android:title="@string/bottom_nav_farmers_txt"
+        android:iconTint="@color/primary_icon"/>
+
+    <item android:id="@+id/product_manage_nav_id"
+        android:icon="@drawable/ic_orders_icon"
+        android:title="@string/bottom_nav_products_txt"
+        android:iconTint="@color/primary_icon"/>
+
+    <item android:id="@+id/transactions_manage_nav_id"
+        android:icon="@drawable/ic_receipt_icon"
+        android:title="@string/bottom_nav_transactions_txt"
+        android:iconTint="@color/primary_icon"/>
+
+    <item android:id="@+id/admin_profile_nav_id"
+        android:icon="@drawable/ic_user_icon"
+        android:title="@string/bottom_nav_profile_txt"
+        android:iconTint="@color/primary_icon"/>
+
+</menu>

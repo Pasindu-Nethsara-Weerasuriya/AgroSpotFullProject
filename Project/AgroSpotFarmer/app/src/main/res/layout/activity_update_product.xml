@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/third_white">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bg_main_fragment_container"
+        android:padding="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:orientation="vertical">
+
+        <!--product image adding section-->
+
+        <com.google.android.material.card.MaterialCardView
+
+            android:id="@+id/UpdateproductImgCardId"
+            android:layout_width="204dp"
+            android:layout_height="171dp"
+            app:cardCornerRadius="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="19dp"
+            android:layout_marginBottom="22dp"
+            app:strokeWidth="0dp"
+            android:clickable="true"
+            android:elevation="1dp"
+            app:cardBackgroundColor="@color/secondary_white">
+
+            <ImageView
+
+                android:id="@+id/UpdateproductImgIconId"
+                android:layout_width="204dp"
+                android:layout_height="171dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_image_add_icon"
+                android:layout_gravity="center"
+                android:contentDescription="@string/add_product_add_image_sction_desc"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!--product image adding section-->
+
+        <!--nested scroll view-->
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp"
+            android:layout_gravity="center">
+
+            <!--linear layout vertical-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <!---product name-->
+
+                <EditText
+
+                    android:id="@+id/updateProduct_product_name_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/shape_bg_input_box_bg"
+                    android:padding="10dp"
+                    android:hint="@string/add_product_product_name_txt"
+                    android:textColorHint="@color/primary_black_text"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:inputType="text"
+                    android:layout_marginBottom="14dp"
+                    android:letterSpacing="0.05"/>
+
+                <!---product name-->
+
+                <!---kg-->
+
+                <LinearLayout
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:layout_marginBottom="14dp">
+
+                    <EditText
+
+                        android:id="@+id/updateProduct_product_quantity_id"
+                        android:layout_width="136dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/shape_bg_input_box_bg"
+                        android:padding="10dp"
+                        android:hint="@string/add_product_enter_quantity_txt"
+                        android:textColorHint="@color/primary_black_text"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:inputType="text"
+                        android:letterSpacing="0.05"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="13dp"
+                        android:text="@string/add_product_kg_txt"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <!---kg-->
+
+                <!---price per kilo-->
+
+                <LinearLayout
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:layout_marginBottom="14dp">
+
+                    <EditText
+
+                        android:id="@+id/updateProduct_product_pricePreKilo_id"
+                        android:layout_width="136dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/shape_bg_input_box_bg"
+                        android:padding="10dp"
+                        android:hint="@string/add_product_enter_price_txt"
+                        android:textColorHint="@color/primary_black_text"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:inputType="text"
+                        android:letterSpacing="0.05"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="13dp"
+                        android:text="@string/add_product_per_kilo_txt"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <!---price per kilo-->
+
+                <!---price for all-->
+
+                <LinearLayout
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:layout_marginBottom="14dp">
+
+                    <EditText
+
+                        android:id="@+id/updateProduct_product_totalPrice_id"
+                        android:layout_width="136dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/shape_bg_input_box_bg"
+                        android:padding="10dp"
+                        android:hint="@string/add_product_total_price_txt"
+                        android:focusable="false"
+                        android:textColorHint="@color/primary_black_text"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:inputType="text"
+                        android:letterSpacing="0.05"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="13dp"
+                        android:text="@string/add_product_for_all_txt"
+                        android:textColor="@color/primary_black_text"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <!---price for all-->
+
+                <!---harvesting date-->
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/add_product_harvesting_date_txt"
+                    android:layout_marginBottom="14dp"
+                    app:hintTextColor="@color/primary_black_text">
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/updateProductHarvestingDateEditTextId"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_black_text"
+                        android:background="@drawable/shape_bg_input_box_bg"
+                        android:focusable="false"
+                        android:clickable="true"
+                        android:inputType="none"/>
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!---harvesting date-->
+
+                <!--location pickup-->
+
+                <EditText
+
+                    android:id="@+id/updateProduct_product_sellingLocation_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/shape_bg_input_box_bg"
+                    android:padding="10dp"
+                    android:hint="@string/add_product_product_location_txt"
+                    android:textColorHint="@color/primary_black_text"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:inputType="text"
+                    android:layout_marginBottom="14dp"
+                    android:letterSpacing="0.05"
+
+                    android:drawableStart="@drawable/ic_agrospot_navicon"
+                    android:drawablePadding="10dp"
+
+                    android:focusable="false"
+                    android:clickable="true"/>
+
+                <!--location pickup-->
+
+                <!--product list button-->
+
+                <com.google.android.material.card.MaterialCardView
+
+                    android:id="@+id/updateProductBtn_Id"
+                    android:layout_width="130dp"
+                    android:layout_height="48dp"
+                    app:cardCornerRadius="2dp"
+                    android:layout_gravity="center_horizontal"
+                    app:cardBackgroundColor="@color/primary_green"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/confirm_update_btn_txt"
+                        android:textColor="@color/primary_white"
+                        android:fontFamily="@font/poppins"
+                        android:layout_gravity="center"
+                        android:textSize="12sp"
+                        android:textStyle="bold"/>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--product list button-->
+
+            </LinearLayout>
+
+            <!--linear layout vertical-->
+
+        </androidx.core.widget.NestedScrollView>
+
+        <!--nested scroll view-->
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

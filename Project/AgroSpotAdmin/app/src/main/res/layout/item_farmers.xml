@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/productItemCardId"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="6dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="@color/primary_stroke"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:background="@color/secondary_white"
+        android:padding="10dp">
+
+        <!--product item desc area-->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_vertical"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="15dp"
+            android:paddingEnd="6dp">
+
+            <!--user name-->
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+
+                    android:id="@+id/farmerNameId"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Sahan Palliyaguru"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="17sp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.07"/>
+
+            </LinearLayout>
+
+            <!--product name-->
+
+            <!--userreg date-->
+
+            <LinearLayout
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:layout_height="wrap_content"
+                    android:text="Reg Date:-"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+                <TextView
+
+                    android:id="@+id/farmerRegDateId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2026 -10 -12"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+            </LinearLayout>
+
+            <!--userreg date-->
+
+            <!--Email address-->
+
+            <LinearLayout
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:layout_height="wrap_content"
+                    android:text="Email address:-"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+                <TextView
+
+                    android:id="@+id/farmerEmailId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="sahan@gmail.com"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:layout_marginEnd="6dp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+            </LinearLayout>
+
+            <!--Email address-->
+
+            <!--Mobile number-->
+
+            <LinearLayout
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:layout_height="wrap_content"
+                    android:text="Mobile number:-"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+                <TextView
+
+                    android:id="@+id/farmerMobileId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0771234560"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="10sp"
+                    android:layout_marginEnd="6dp"
+                    android:textColor="@color/primary_black_text"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+            </LinearLayout>
+
+            <!--Mobile number-->
+
+            <!--button group-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center_vertical">
+
+                <com.google.android.material.card.MaterialCardView
+
+                    android:id="@+id/statusShowCardId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/secondary_green"
+                    app:cardCornerRadius="1dp"
+                    app:strokeWidth="0dp"
+                    app:contentPadding="4dp"
+                    android:layout_gravity="center"
+                    android:layout_marginStart="8dp">
+
+                    <TextView
+
+                        android:id="@+id/statusShowId"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Active"
+                        android:textSize="10sp"
+                        android:textColor="@color/primary_white_text"
+                        android:fontFamily="@font/poppins"
+                        android:letterSpacing="0.05"/>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--space-->
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="3" />
+
+                <!--space-->
+
+                <!--call button-->
+
+                <com.google.android.material.card.MaterialCardView
+
+                    android:id="@+id/callFarmerBtnId"
+                    android:layout_width="60dp"
+                    android:layout_height="30dp"
+                    app:cardCornerRadius="2dp"
+                    android:clickable="true"
+                    android:layout_gravity="center"
+                    app:strokeWidth="0dp"
+                    app:contentPadding="7dp"
+                    android:layout_marginEnd="17dp"
+                    app:cardBackgroundColor="@color/primary_muted_olive_green">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_call_icon"/>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--call button-->
+
+                <!--block button-->
+
+                <com.google.android.material.card.MaterialCardView
+
+                    android:id="@+id/farmerRemoveBtnId"
+                    android:layout_width="40dp"
+                    android:layout_height="30dp"
+                    app:cardCornerRadius="2dp"
+                    android:clickable="true"
+                    app:strokeWidth="0dp"
+                    android:layout_gravity="center"
+                    app:contentPadding="7dp"
+                    app:cardBackgroundColor="@color/primary_red">
+
+                    <ImageView
+
+                        android:id="@+id/farmerRemoveBtnImgId"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_block_icon"
+                        app:tint="@color/primary_black_text"/>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--block button-->
+
+            </LinearLayout>
+
+            <!--button group-->
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</com.google.android.material.card.MaterialCardView>

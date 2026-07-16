@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--primary colors-->
+
+    <color name="primary_green">#49672D</color>
+    <color name="primary_white">#FFFFFF</color>
+    <color name="primary_red">#BA1A1A</color>
+    <color name="primary_dark_teal">#1E4E4C</color>
+    <color name="primary_blue_green">#386664</color>
+    <color name="primary_mint_green">#BBECE9</color>
+    <color name="primary_muted_olive_green">#57624A</color>
+
+    <!--primary colors-->
+
+    <!--secondary colors-->
+
+    <color name="secondary_white">#F3F5E9</color>
+    <color name="secondary_green">#AFD18C</color>
+
+    <!--secondary colors-->
+
+    <!--third colors-->
+
+    <color name="third_green">#DBE7C9</color>
+
+    <color name="third_white">#F9FAEF</color>
+
+    <!--third colors-->
+
+    <!--strokes colors-->
+
+    <color name="primary_stroke">#C4C8BA</color>
+
+    <!--strokes colors-->
+
+    <!--text colors-->
+
+    <color name="primary_black_text">#1A1D16</color>
+
+    <color name="primary_white_text">#FFFFFF</color>
+
+    <color name="primary_green_text">#49672D</color>
+
+    <!--text colors-->
+
+    <!--icon colors-->
+
+    <color name="primary_icon">#000000</color>
+
+    <!--icon colors-->
+
+</resources>

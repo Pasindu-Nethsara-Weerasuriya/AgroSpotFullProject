@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="96dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="15dp"
+    android:background="@drawable/shape_bg_common_header">
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:contentDescription="Logo desciption"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/ic_agrospot_main_appicon"/>
+
+    <!--logout btn-->
+
+    <com.google.android.material.card.MaterialCardView
+
+        android:id="@+id/headerLogoutBtnId"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardBackgroundColor="@android:color/transparent"
+        android:clickable="true"
+        app:cardElevation="0dp"
+        app:strokeWidth="0dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_vertical"
+            android:contentDescription="Logout button"
+            android:src="@drawable/ic_login_icon"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!--logout btn-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

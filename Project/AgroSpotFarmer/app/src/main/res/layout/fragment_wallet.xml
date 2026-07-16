@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:background="@color/third_white"
+    android:padding="13dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--scrollview-->
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="5dp">
+
+            <!--main container-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!--wallet area-->
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="4dp"
+                    app:strokeWidth="0dp"
+                    android:layout_gravity="center_vertical"
+                    app:cardBackgroundColor="@color/primary_mint_green"
+                    android:layout_marginBottom="13dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="35dp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/ic_agrospotfarmer_profile_success"
+                            android:contentDescription="Wallet Icon"
+                            android:layout_marginBottom="14dp"/>
+
+                        <!--Today sells-->
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="21dp"
+                            android:layout_gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="Today Selling"
+                                android:textColor="@color/primary_black_text"
+                                android:fontFamily="@font/poppins"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:letterSpacing="0.05"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="LKR"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textSize="13sp"
+                                android:textColor="@color/primary_black_text"
+                                android:layout_marginEnd="5dp"
+                                android:letterSpacing="0.05"/>
+
+                            <TextView
+                                android:id="@+id/wallet_today_selling_price_id"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="@string/wallet_today_selling_price_txt"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textSize="13sp"
+                                android:textColor="@color/primary_black_text"
+                                android:layout_marginEnd="3dp"
+                                android:letterSpacing="0.05"/>
+
+                        </LinearLayout>
+
+                        <!--Today sells-->
+
+                        <!--Total sells-->
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="14dp"
+                            android:layout_gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="Total Sells"
+                                android:textColor="@color/primary_black_text"
+                                android:fontFamily="@font/poppins"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:letterSpacing="0.05"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="LKR"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textSize="13sp"
+                                android:textColor="@color/primary_black_text"
+                                android:layout_marginEnd="5dp"
+                                android:letterSpacing="0.05"/>
+
+                            <TextView
+                                android:id="@+id/wallet_total_selling_price_id"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:text="@string/wallet_total_selling_price_txt"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textSize="13sp"
+                                android:textColor="@color/primary_black_text"
+                                android:layout_marginEnd="3dp"
+                                android:letterSpacing="0.05"/>
+
+                        </LinearLayout>
+
+                        <!--Total sells-->
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--wallet area-->
+
+                <!--withdrawable amount enter field-->
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    app:strokeWidth="0dp"
+                    android:layout_gravity="center_vertical"
+                    app:cardBackgroundColor="@color/third_green"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginBottom="23dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_gravity="center_vertical"
+                        android:padding="10dp">
+
+                        <!--withdrawal amount txt-->
+
+                        <EditText
+
+                            android:id="@+id/withdrawal_withdrawle_amount_txt_id"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:inputType="number"
+                            android:layout_marginTop="25dp"
+                            android:layout_gravity="center_vertical"
+                            android:background="@drawable/shape_bg_input_box_bg"
+                            android:hint="@string/withdrawale_enter_amount_want_to_withdraw_txt"
+                            android:fontFamily="@font/poppins"
+                            android:padding="11dp"
+                            android:textColorHint="@color/primary_black_text"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="10dp"
+                            android:letterSpacing="0.05"/>
+
+                        <!--withdrawal amount txt-->
+
+                        <!--withdraw confirm btn-->
+
+                        <com.google.android.material.card.MaterialCardView
+
+                            android:id="@+id/withdrawale_confirm_withdrawle_amount_btn_id"
+                            android:layout_width="135dp"
+                            android:layout_height="48dp"
+                            app:cardCornerRadius="2dp"
+                            android:clickable="true"
+                            android:layout_gravity="center"
+                            app:strokeWidth="0dp"
+                            app:contentPadding="7dp"
+                            android:layout_marginTop="10dp"
+                            app:cardBackgroundColor="@color/primary_green">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:text="Confirm Withdrawal"
+                                android:textSize="10sp"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textColor="@color/primary_white_text"
+                                android:letterSpacing="0.07"/>
+
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!--withdraw confirm btn-->
+
+                        <!--warning txt-->
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:text="After confirm the withdrawal you cant cancel withdrawal."
+                            android:textSize="10sp"
+                            android:layout_marginTop="16dp"
+                            android:fontFamily="@font/poppins"
+                            android:textStyle="bold"
+                            android:textColor="@color/primary_red"
+                            android:letterSpacing="0.05"/>
+
+                        <!--warning txt-->
+
+                        <!--warning txt-->
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:text="Your request will be processed within 24 hours after admin verification"
+                            android:textSize="10sp"
+                            android:lineHeight="20dp"
+                            android:layout_marginTop="6dp"
+                            android:layout_marginBottom="31dp"
+                            android:fontFamily="@font/poppins"
+                            android:textStyle="bold"
+                            android:textColor="@color/primary_red"
+                            android:letterSpacing="0.05"/>
+
+                        <!--warning txt-->
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--withdrawable amount enter field-->
+
+                <!--withdrawable status check-->
+
+                <com.google.android.material.card.MaterialCardView
+
+                    android:id="@+id/withdrawal_see_withdrawales_btn_id"
+                    android:layout_width="122dp"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    app:strokeWidth="0dp"
+                    android:layout_gravity="center_vertical"
+                    app:cardBackgroundColor="@color/primary_muted_olive_green"
+                    android:layout_marginTop="23dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_gravity="center_vertical"
+                        android:padding="7dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="26dp"
+                            android:src="@drawable/ic_agrospot_payment_transaction"
+                            android:layout_gravity="center"/>
+
+                        <!--warning txt-->
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="See Withdrawals"
+                            android:textSize="10sp"
+                            android:layout_marginTop="6dp"
+                            android:layout_marginBottom="3dp"
+                            android:fontFamily="@font/poppins"
+                            android:textStyle="bold"
+                            android:textColor="@color/primary_white_text"
+                            android:letterSpacing="0.05"/>
+
+                        <!--warning txt-->
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!--withdrawable status check-->
+
+            </LinearLayout>
+
+            <!--main container-->
+
+        </androidx.core.widget.NestedScrollView>
+
+        <!--scrollview-->
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
